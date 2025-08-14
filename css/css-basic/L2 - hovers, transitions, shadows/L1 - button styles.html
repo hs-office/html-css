@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>button style exercise</title>
+  <!-- load google sans font -->
+  <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <!-- css styles -->
+  <style>
+    /* Base button styles that all buttons share */
+    button {
+      font-family: 'Google Sans', Arial, sans-serif;
+      cursor: pointer;
+      border: none;
+      margin-right: 20px;
+      font-size: 1.2rem; /* This controls the overall scale */
+      padding: 0.5em 1.5em; /* em units scale with font-size */
+      height: auto; /* Let height be determined by content */
+      line-height: 1.5; /* Ensures vertical centering */
+    }
+
+    .sub-button {
+      background-color: #e32020;
+      color: white;
+      border-radius: 4px;
+
+    }
+
+    /* change color change when hover */
+    .sub-button:hover {
+      background-color: lightgreen;
+    }
+    /* change color change when click */
+    .sub-button:active {
+      background-color: lightyellow;
+    }
+
+    .sub-button1 {
+      background-color: #e32020;
+      color: white;
+      border-radius: 4px;
+      /* do transition style */
+      transition: opacity 0.15s;
+    }
+    /* change color change when hover */
+    .sub-button1:hover {
+      opacity: 0.7;
+    }
+    /* change color change when click */
+    .sub-button1:active {
+      opacity: 0.3;
+    }
+
+    .button-2 {
+      background-color: white;
+      border: 1px solid #31c1fb;
+      color: #72c8fc;
+      border-radius: 4px;
+      transition: background-color 1s;
+    }
+
+    .button-2:hover {
+      background-color: #31c1fb;
+      color: white;
+    }
+    .button-2:active {
+      opacity: 0.7;
+    }
+
+    .button-3 {
+      background-color: #31c1fb;
+      color: white;
+      border-radius: 50px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+<button class="sub-button">SUBSCRIBE</button>
+<button class="sub-button1">SUBSCRIBE 1</button>
+<button class="button-2">JOIN</button>
+<button class="button-3">Tweet</button>
+
+</body>
+</html>
